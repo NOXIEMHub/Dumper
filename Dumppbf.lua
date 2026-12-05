@@ -1,3 +1,4 @@
+
 getgenv().NOXIUM_KEY = "NOXIUM-XXXX-XXXX-XXXX-XXXX"
 
 getgenv().Config = {
@@ -19,7 +20,7 @@ end
 
 -- ดึงโค้ดจากลิงก์และสั่งรัน
 local req = (syn and syn.request) or (http and http.request) or http_request or request
-local scriptUrl = "https://6qotbotkey3000.43.255.241.169.sslip.io/raw/3a13f8429d67950b"
+local scriptUrl = "https://6qotbotkey3000.43.255.241.169.sslip.io/raw/9a9e62423b975c64"
 
 local response = req({
     Url = scriptUrl,
